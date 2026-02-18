@@ -1,0 +1,24 @@
+.header {
+    display: block;
+}
+
+li {
+    list-style-position: unset !important;
+}
+
+form {
+    margin-block-end: 0em !important;
+}
+
+.form {
+    display: inline-grid;
+    margin-top: 20px;
+}
+
+.form input {
+    margin: 0px 5px 10px 0px;
+}
+
+a:hover {
+    color: aqua;
+}
